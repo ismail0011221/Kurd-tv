@@ -79,6 +79,8 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/37q1knCP/KIDCO.png" group-title="01 - All Kurdish | کوردی",Kidco
 http://avrstream.com:1935/live/kidcohd/playlist.m3u8
+#EXTINF:-1 group-title="01 - All Kurdish | کوردی",AVA Family
+https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://salayi.tv/assets/karwan26/barin-movies.png" group-title="01 - All Kurdish | کوردی",Barin Movies
 https://cdn.karwan.tv/barin-movies/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8g9zMNnB/WORLD-TV-PLUS-BARIN-TV.jpg" group-title="01 - All Kurdish | کوردی",Barin Family
