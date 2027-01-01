@@ -16,4 +16,7 @@ Season 1 in Kurdish Sorani, then Arabic subtitles for seasons 2–8.
 | 7 | Arabic · العربية | [SubDL · Season 7 subtitles](https://subdl.com/subtitle/sd1300151/dexter/seventh-season/arabic) |
 | 8 | Arabic · العربية | [SubDL · Season 8 subtitles](https://subdl.com/subtitle/sd1300151/dexter/eighth-season/arabic) |
 
-These links are for finding subtitle options. Episode coverage and subtitle timing have not been checked. No playable TiviMate source has been verified for this series.
+**Series finale · Season 8, Episode 12**  
+[Remember the Monsters? on OSN+](https://osnplus.com/en-sa/episode/remember-the-monsters-71721) · [Paramount+ episode guide](https://www.paramountplus.com/shows/dexter/episodes/8/)
+
+These pages open in a browser. Availability in Iraq and Arabic subtitles for the finale are unconfirmed. The table lists subtitle options. Episode coverage and subtitle timing have not been checked. No playable TiviMate source has been verified for this series.
